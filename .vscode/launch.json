@@ -1,0 +1,38 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Debug (ST-Link)",
+      "type": "cortex-debug",
+      "request": "launch",
+      "servertype": "stlink",
+      "cwd": "${workspaceFolder}",
+      "executable": "${workspaceFolder}/build/Button_Interrupt_HAL.elf",
+      "device": "STM32C031C6",
+      "runToEntryPoint": "main",
+      "preLaunchTask": "Build",
+      "armToolchainPath": "${workspaceFolder}\\tools\\gcc-arm\\bin",
+      "gdbPath": "${workspaceFolder}\\tools\\gcc-arm\\bin\\arm-none-eabi-gdb.exe",
+      "gdbArgs": [
+        "-ex", "set charset UTF-8"
+      ],
+      "showDevDebugOutput": "none"
+    },
+    {
+      "name": "Debug (ST-Link) - No Build",
+      "type": "cortex-debug",
+      "request": "launch",
+      "servertype": "stlink",
+      "cwd": "${workspaceFolder}",
+      "executable": "${workspaceFolder}/build/Button_Interrupt_HAL.elf",
+      "device": "STM32C031C6",
+      "runToEntryPoint": "main",
+      "armToolchainPath": "${workspaceFolder}\\tools\\gcc-arm\\bin",
+      "gdbPath": "${workspaceFolder}\\tools\\gcc-arm\\bin\\arm-none-eabi-gdb.exe",
+      "gdbArgs": [
+        "-ex", "set charset UTF-8"
+      ],
+      "showDevDebugOutput": "none"
+    }
+  ]
+}

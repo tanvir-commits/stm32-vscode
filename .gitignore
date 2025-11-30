@@ -7,6 +7,10 @@ Debug/
 .settings/
 RemoteSystemsTempFiles/
 
+# Build outputs
+build/
+tools/
+
 # Build artifacts
 *.o
 *.d
@@ -48,7 +52,7 @@ RemoteSystemsTempFiles/
 *.app
 
 # IDE files
-.vscode/
+# .vscode/ - Keep VS Code configs for sharing
 .idea/
 *.swp
 *.swo
